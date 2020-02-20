@@ -165,6 +165,8 @@ Now Create a Peering connection at OHIO region where we have launched the PRIVAT
 Accept request at North Verginia region .
 Add public IP with Peering connections ID as per below 
  
+AKIASM2G2YEOZVMKELRW
+Ma+1IG0eqO/u6u8v8xXMQU6DTrYAZynf8Dhm4hXk
 
  	Now copy Private.pem(EC2 jo Private subnet me hai) to /home/ec2-user as private-oh-ali.pem  in Public EC2 from my local /c/SSH
 And as per below command use this .pem to login to PRIVATE EC2.
